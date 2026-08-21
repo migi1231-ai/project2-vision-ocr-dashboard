@@ -95,3 +95,12 @@ streamlit run app/vision_dashboard.py
   - **화질별 인식 성능 비교**: 일반 이미지 vs 저해상도/노이즈 이미지 인식률 비교
   - **예외 건 집중 검토 테이블**: '확인필요' 및 '보완완료' 항목 필터링 및 상세 검토
   - **사이드바 필터**: 문서 유형, 소속/상호명, 상태, 화질 조건별 실시간 필터링
+
+---
+
+## 🌐 GitHub Pages 실시간 웹 대시보드
+
+- **배포 주소**: [https://migi1231-ai.github.io/project2-vision-ocr-dashboard/](https://migi1231-ai.github.io/project2-vision-ocr-dashboard/)
+- **독립 실행 웹 대시보드**: `index.html` (Tailwind CSS + Chart.js + 내장 데이터셋 기반 정적 대시보드)
+- **GitHub 저장소**: [https://github.com/migi1231-ai/project2-vision-ocr-dashboard](https://github.com/migi1231-ai/project2-vision-ocr-dashboard)
+
